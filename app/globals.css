@@ -1,7 +1,7 @@
 /* Apple-style: SF-like type, huge headlines, black/white bands, frosted nav, pill buttons. */
 :root{--ink:#1d1d1f;--muted:#6e6e73;--blue:#0066cc;--btn:#0071e3;--alt:#f5f5f7;--line:#d2d2d7}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:var(--font-oxygen-mono),"Oxygen Mono",ui-monospace,monospace;color:var(--ink);background:#fff;line-height:1.47;-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+body{margin:0;font-family:var(--font-whyte),"Whyte",-apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.47;-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
 a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
 .site-header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;height:48px;padding:0 max(1.5rem,calc((100vw - 1024px)/2));background:rgba(251,251,253,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);font-size:12px}
 .logo{display:inline-flex;align-items:center;gap:.55rem;font-weight:400;letter-spacing:.35em;color:var(--ink);font-size:14px}
@@ -46,3 +46,12 @@ footer p{margin:.3rem 0}
 .hero-img{width:min(420px,80vw);height:auto;margin-top:3.5rem;border-radius:28px}
 .band-img{width:min(880px,92vw);height:auto;margin-top:3rem;border-radius:28px}
 .full-img{display:block;width:100%;height:auto}
+
+/* concept.vc pairing: Whyte-style grotesque headlines, Space Mono labels */
+.logo,nav,.hero .eyebrow,.card time,article.post time,footer,.stat span,.form-note{
+  font-family:var(--font-space-mono),"Space Mono",ui-monospace,monospace;
+}
+.hero .eyebrow{font-size:14px;letter-spacing:.25em;text-transform:uppercase;color:var(--ink)}
+.hero h1,.band-dark h2,.band-light h2,.section-title{font-weight:500;letter-spacing:-.03em}
+.logo{letter-spacing:.2em}
+nav{text-transform:uppercase;letter-spacing:.08em}

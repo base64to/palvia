@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300">
-  <style>@import url('https://fonts.googleapis.com/css2?family=Oxygen+Mono&amp;display=swap');</style>
+  <style>@import url('https://fonts.googleapis.com/css2?family=Space+Mono&amp;display=swap');</style>
   <rect width="900" height="300" fill="#ffffff"/>
-  <text x="450" y="185" text-anchor="middle" font-family="'Oxygen Mono', monospace" font-size="104" letter-spacing="26" fill="#1d1d1f">PALVIA</text>
+  <text x="450" y="185" text-anchor="middle" font-family="'Space Mono', monospace" font-size="104" letter-spacing="26" fill="#1d1d1f">PALVIA</text>
 </svg>

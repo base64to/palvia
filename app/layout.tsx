@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Oxygen_Mono } from "next/font/google";
+import { Inter, Space_Mono } from "next/font/google";
 import "./globals.css";
 
-const oxygenMono = Oxygen_Mono({ weight: "400", subsets: ["latin"], variable: "--font-oxygen-mono" });
+// Whyte (ABC Dinamo) is a commercial font; Inter is the closest free
+// grotesque stand-in. Drop licensed Whyte files in and swap --font-whyte.
+const whyte = Inter({ subsets: ["latin"], variable: "--font-whyte" });
+const spaceMono = Space_Mono({ weight: ["400", "700"], subsets: ["latin"], variable: "--font-space-mono" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://palvia.xyz"),
@@ -14,7 +17,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={oxygenMono.variable}>
+    <html lang="en" className={`${whyte.variable} ${spaceMono.variable}`}>
       <body>
         <header className="site-header">
           <Link href="/" className="logo">
