@@ -12,7 +12,6 @@ export default function Home() {
           when soap wins, and the habits that keep hands clean. CDC-accurate, no hype.
         </p>
         <SubscribeForm />
-        <p className="form-note">Free daily email. Also on TikTok as @palvia.xyz.</p>
       </section>
 
       <h2>Daily blog</h2>
