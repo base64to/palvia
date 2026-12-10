@@ -14,7 +14,7 @@ export async function POST(req: Request) {
   try {
     const res = await fetch(`https://formsubmit.co/ajax/${NOTIFY_EMAIL}`, {
       method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      headers: { "Content-Type": "application/json", Accept: "application/json", Referer: "https://palvia.xyz/" },
       body: JSON.stringify({
         email: normalized,
         _subject: `New PALVIA subscriber: ${normalized}`,
@@ -22,7 +22,8 @@ export async function POST(req: Request) {
         _template: "table",
       }),
     });
-    if (!res.ok) throw new Error(`FormSubmit ${res.status}`);
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || data.success === "false") throw new Error(`FormSubmit ${res.status}`);
   } catch {
     return NextResponse.json({ error: "Subscribe failed" }, { status: 502 });
   }
