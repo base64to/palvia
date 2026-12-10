@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="PALVIA droplet logo">
+  <rect width="400" height="400" fill="#0a1622"/>
+  <defs>
+    <clipPath id="drop">
+      <path d="M200 42 C200 42 92 176 92 252 a108 108 0 0 0 216 0 C308 176 200 42 200 42 Z"/>
+    </clipPath>
+  </defs>
+  <g transform="translate(400 0) scale(-1 1)" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round">
+    <path d="M200 42 C200 42 92 176 92 252 a108 108 0 0 0 216 0 C308 176 200 42 200 42 Z"/>
+    <g clip-path="url(#drop)">
+      <path d="M70 196 C120 150 165 150 205 196 C245 242 285 244 330 206"/>
+      <path d="M70 248 C120 202 165 202 205 248 C245 294 285 296 330 258"/>
+      <path d="M70 300 C120 254 165 254 205 300 C245 346 285 348 330 310"/>
+    </g>
+  </g>
+</svg>
