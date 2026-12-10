@@ -7,11 +7,8 @@ export default function Home() {
     <>
       <section className="hero" id="subscribe">
         <p className="eyebrow">PALVIA</p>
-        <h1>Clean hands.<br /><span className="gradient">Explained simply.</span></h1>
-        <p className="sub">
-          One short hygiene tip a day. The benefits of hand sanitizer,
-          when soap wins, and the habits that keep hands clean.
-        </p>
+        <h1>Clean hands.</h1>
+<p className="sub">The benefits and habits that keep hands clean.</p>
         <SubscribeForm />
       </section>
 
