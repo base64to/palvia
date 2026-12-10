@@ -29,7 +29,7 @@ export default function Home() {
       <div className="wrap">
         <h2 className="section-title">Daily blog</h2>
         <div className="grid">
-          {posts.map((p) => (
+          {[...posts].reverse().map((p) => (
             <article className="card" key={p.slug}>
               <time dateTime={p.date}>{p.date}</time>
               <h3><Link href={`/blog/${p.slug}`}>{p.title}</Link></h3>

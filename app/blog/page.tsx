@@ -12,7 +12,7 @@ export default function BlogIndex() {
     <>
       <div className="wrap"><h1 className="section-title">Daily clean-hands blog</h1>
       <div className="grid">
-        {posts.map((p) => (
+        {[...posts].reverse().map((p) => (
           <article className="card" key={p.slug}>
             <time dateTime={p.date}>{p.date}</time>
             <h3><Link href={`/blog/${p.slug}`}>{p.title}</Link></h3>
