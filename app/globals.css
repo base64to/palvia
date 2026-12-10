@@ -55,3 +55,30 @@ footer p{margin:.3rem 0}
 .hero h1,.band-dark h2,.band-light h2,.section-title{font-weight:500;letter-spacing:-.03em}
 .logo{letter-spacing:.2em}
 nav{text-transform:uppercase;letter-spacing:.08em}
+
+/* PALVIA palette (Leon, 2026-12-10) — use these colors from now on */
+:root{
+  --coral:#D47570; --apricot:#ECB77E; --butter:#E7DDAF; --sage:#D0E2B4;
+  --seafoam:#C6E4D6; --lavender:#D8C9E8; --blush:#EFCAD4;
+  --blue:var(--coral); --btn:var(--coral); --alt:var(--butter);
+}
+.hero{background:linear-gradient(180deg,var(--blush),#fff 85%)}
+.hero h1 .gradient{background:linear-gradient(90deg,var(--coral),var(--apricot),#b7a6d9);-webkit-background-clip:text;background-clip:text}
+.hero .eyebrow{color:var(--coral)}
+.subscribe button{background:var(--coral);color:#fff}
+.subscribe button:hover{background:#c4645f}
+.subscribe input:focus{border-color:var(--coral);box-shadow:0 0 0 4px rgba(212,117,112,.18)}
+.nav-cta{background:var(--coral)}
+.band-dark{background:var(--lavender);color:var(--ink)}
+.band-dark p,.band-dark .stat span{color:#5c5470}
+.band-light{background:var(--seafoam)}
+.card{background:var(--butter)}
+.card:nth-child(7n+2){background:var(--sage)}
+.card:nth-child(7n+3){background:var(--seafoam)}
+.card:nth-child(7n+4){background:var(--lavender)}
+.card:nth-child(7n+5){background:var(--blush)}
+.card:nth-child(7n+6){background:var(--apricot)}
+.card:nth-child(7n+7){background:#f3d9d7}
+.card p{color:#4c4c52}
+footer{background:var(--blush);color:#5c4a52}
+.logo-mark{color:var(--coral)}
