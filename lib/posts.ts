@@ -1,0 +1,118 @@
+// Daily clean-hands blog. Mirrors the @palvia.xyz TikTok posts:
+// one searchable phrase, one clear tip, CDC-accurate claims only.
+// Add one entry per day; newest first. No product claims.
+
+export type Post = {
+  slug: string;
+  date: string; // YYYY-MM-DD
+  keyword: string;
+  title: string;
+  description: string;
+  body: string[];
+  question: string;
+};
+
+export const posts: Post[] = [
+  {
+    slug: "hand-sanitizer-alcohol-percentage",
+    date: "2026-12-10",
+    keyword: "hand sanitizer alcohol percentage",
+    title: "Hand Sanitizer Alcohol Percentage: Look for 60% or Higher",
+    description:
+      "Hand sanitizer alcohol percentage matters. The CDC recommends at least 60% alcohol when soap and water aren't available.",
+    body: [
+      "Hand sanitizer alcohol percentage matters. Check your label before you rely on it.",
+      "When soap and water aren't available, the CDC recommends a hand sanitizer with at least 60% alcohol. Below that, it may not work well.",
+      "Soap and water is still the best way to clean your hands in most situations. Sanitizer is the backup for when there's no sink — and the percentage on the label decides whether that backup is worth carrying.",
+    ],
+    question: "What hand sanitizer alcohol percentage does your bottle say?",
+  },
+  {
+    slug: "how-to-use-hand-sanitizer",
+    date: "2026-12-11",
+    keyword: "how to use hand sanitizer",
+    title: "How to Use Hand Sanitizer: Cover Everything, Rub Until Dry",
+    description:
+      "How to use hand sanitizer the right way: enough to cover palms, backs, thumbs and fingertips, rubbed in until dry.",
+    body: [
+      "How to use hand sanitizer comes down to coverage and time.",
+      "Apply enough to cover all surfaces of both hands — palms, backs, between fingers, thumbs and fingertips, the spots most people miss.",
+      "Then rub until dry. Don't wipe it off and don't rinse early; sanitizer needs that contact time to work.",
+    ],
+    question: "Which spot do you usually miss — thumbs or fingertips?",
+  },
+  {
+    slug: "when-to-wash-your-hands",
+    date: "2026-12-12",
+    keyword: "when to wash your hands",
+    title: "When to Wash Your Hands: The Key Moments",
+    description:
+      "When to wash your hands: before eating, after transit, after the gym, and when you come home. Soap first, sanitizer as backup.",
+    body: [
+      "When to wash your hands is mostly about key moments: before eating, after public transit, after the gym or grocery store, and when you walk through your front door.",
+      "Cleaning hands at key times helps avoid illness and spreading germs to others, according to the CDC.",
+      "No sink at that moment? Sanitizer with at least 60% alcohol, rubbed over every surface until dry, is the backup.",
+    ],
+    question: "What's your key moment — front door, gym, or before eating?",
+  },
+  {
+    slug: "does-hand-sanitizer-expire",
+    date: "2026-12-13",
+    keyword: "does hand sanitizer expire",
+    title: "Does Hand Sanitizer Expire? Check the Date",
+    description:
+      "Does hand sanitizer expire? Alcohol evaporates over time, so an old bottle may drop below the 60% the CDC recommends.",
+    body: [
+      "Does hand sanitizer expire? Yes — alcohol slowly evaporates, especially from a bottle that's been opened, heated, or left in a car.",
+      "Once the alcohol drops below 60%, it may not work well. The expiry date on the label is your guide.",
+      "Found an old bottle in a drawer? Check the date and the percentage before you trust it.",
+    ],
+    question: "How old is the sanitizer in your bag right now?",
+  },
+  {
+    slug: "hand-sanitizer-vs-soap",
+    date: "2026-12-14",
+    keyword: "hand sanitizer vs soap",
+    title: "Hand Sanitizer vs Soap: Which One, When?",
+    description:
+      "Hand sanitizer vs soap: soap and water wins in most situations, especially for dirty or greasy hands. Sanitizer is the no-sink backup.",
+    body: [
+      "Hand sanitizer vs soap isn't a close contest. Washing with soap and water is the best way to remove germs in most situations.",
+      "Sanitizer may not work well on visibly dirty or greasy hands, and soap and water are more effective for germs like norovirus and for chemicals.",
+      "Use sanitizer — at least 60% alcohol — when there's no sink. Reach for soap whenever there is one.",
+    ],
+    question: "Be honest: sink or sanitizer, which do you reach for?",
+  },
+  {
+    slug: "clean-hands-before-eating",
+    date: "2026-12-15",
+    keyword: "clean hands before eating",
+    title: "Clean Hands Before Eating: The Simplest Habit",
+    description:
+      "Clean hands before eating is one of the easiest hygiene habits: soap and water if you can, 60%+ sanitizer if you can't.",
+    body: [
+      "Clean hands before eating matters because hands touch food, and food touches you.",
+      "Wash with soap and water when you can. At a desk, in a car, or on a trail, sanitizer with at least 60% alcohol is the practical backup.",
+      "Cover palms, backs, thumbs and fingertips, and rub until dry before the first bite.",
+    ],
+    question: "Desk lunch or sink first — which are you?",
+  },
+  {
+    slug: "how-much-hand-sanitizer",
+    date: "2026-12-16",
+    keyword: "how much hand sanitizer to use",
+    title: "How Much Hand Sanitizer to Use",
+    description:
+      "How much hand sanitizer to use: enough to coat both hands fully. If it dries in five seconds, you used too little.",
+    body: [
+      "How much hand sanitizer to use is more than most people apply. Too little dries before it covers your hands.",
+      "Use enough to coat both hands completely — palms, backs, between fingers, thumbs, fingertips — then rub until dry.",
+      "Simple test: if it's gone in five seconds, use more next time.",
+    ],
+    question: "One pump or two — what does your bottle give you?",
+  },
+];
+
+export function getPost(slug: string) {
+  return posts.find((p) => p.slug === slug);
+}
