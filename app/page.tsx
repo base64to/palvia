@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { posts } from "@/lib/posts";
 import SubscribeForm from "./subscribe-form";
+import { heroPurple, trio, hands } from "@/lib/images";
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
           when soap wins, and the habits that keep hands clean.
         </p>
         <SubscribeForm />
+        <img className="hero-img" src={heroPurple} alt="PALVIA pastel purple frosted glass dropper bottle" />
       </section>
 
       <section className="band-dark">
@@ -28,8 +30,10 @@ export default function Home() {
       <section className="band-light">
         <h2>Cover everything.<br />Rub until dry.</h2>
         <p>Palms, backs, thumbs, fingertips. The spots everyone misses, covered.</p>
+        <img className="band-img" src={trio} alt="PALVIA frosted glass bottles in orange, green and purple" />
       </section>
 
+      <img className="full-img" src={hands} alt="Hands using a purple PALVIA dropper bottle" />
       <div className="wrap">
         <h2 className="section-title">Daily blog</h2>
         <div className="grid">
