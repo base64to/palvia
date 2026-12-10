@@ -14,6 +14,20 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "how-long-to-rub-hand-sanitizer",
+    date: "2026-12-10",
+    keyword: "how long to rub hand sanitizer",
+    title: "How Long to Rub Hand Sanitizer: Until It's Dry",
+    description:
+      "How long to rub hand sanitizer: cover every surface and keep rubbing until your hands are completely dry. Don't wipe it off early.",
+    body: [
+      "How long to rub hand sanitizer? Until it's completely dry. Sanitizer needs contact time to work, and wiping or rinsing early cuts that short.",
+      "Cover all surfaces of both hands — palms, backs, between fingers, thumbs and fingertips — then keep rubbing until dry. If it disappears in a few seconds, you probably used too little.",
+      "Soap and water is still the best way to clean your hands in most situations. When there's no sink, use sanitizer with at least 60% alcohol and give it time to dry.",
+    ],
+    question: "How long to rub hand sanitizer — do you actually wait until it's dry?",
+  },
+  {
     slug: "hand-sanitizer-alcohol-percentage",
     date: "2026-12-10",
     keyword: "hand sanitizer alcohol percentage",
