@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function BlogIndex() {
   return (
     <>
-      <h1>Daily clean-hands blog</h1>
+      <div className="wrap"><h1 className="section-title">Daily clean-hands blog</h1>
       <div className="grid">
         {posts.map((p) => (
           <article className="card" key={p.slug}>
@@ -19,7 +19,7 @@ export default function BlogIndex() {
             <p>{p.description}</p>
           </article>
         ))}
-      </div>
+      </div></div>
     </>
   );
 }

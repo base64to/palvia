@@ -23,7 +23,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
   const post = getPost((await params).slug);
   if (!post) notFound();
   return (
-    <article>
+    <article className="post">
       <time dateTime={post.date}>{post.date}</time>
       <h1>{post.title}</h1>
       {post.body.map((para, i) => <p key={i}>{para}</p>)}
