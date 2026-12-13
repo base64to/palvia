@@ -14,6 +14,50 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "does-hand-sanitizer-kill-norovirus",
+    date: "2026-12-13",
+    keyword: "does hand sanitizer kill norovirus",
+    title: "Does Hand Sanitizer Kill Norovirus? Soap and Water Is Better",
+    description:
+      "Does hand sanitizer kill norovirus? Not well — for norovirus, soap and water is the better tool. Sanitizer is the backup for when there's no sink.",
+    body: [
+      "Does hand sanitizer kill norovirus? Not well. Knowing that limit matters before you rely on a bottle to handle every germ.",
+      "For norovirus, washing with soap and water is the better tool. The same goes for visibly dirty or greasy hands and for chemicals.",
+      "Save sanitizer — at least 60% alcohol, covering every surface and rubbed until dry — for when there's no sink. When there is one, wash.",
+    ],
+    question:
+      "Does hand sanitizer kill norovirus — did you know soap and water is better for it?",
+  },
+  {
+    slug: "clean-hands-when-you-get-home",
+    date: "2026-12-12",
+    keyword: "clean hands when you get home",
+    title: "Clean Hands When You Get Home: The Doorway Ritual",
+    description:
+      "Clean hands when you get home: keys down, wash with soap and water, or use sanitizer with at least 60% alcohol and rub until dry.",
+    body: [
+      "Clean hands when you get home is an easy habit to anchor: keys down, hands cleaned, then relax into your home.",
+      "Wash with soap and water when you can — it's the best way to clean your hands in most situations. With no sink handy, use sanitizer with at least 60% alcohol, cover every surface, and rub until dry.",
+      "Making the front door a clean-hands moment means whatever your hands picked up outside stays outside, before you touch food, your face, or your phone.",
+    ],
+    question: "Clean hands when you get home — first thing, or do you forget?",
+  },
+  {
+    slug: "when-hand-sanitizer-doesnt-work",
+    date: "2026-12-12",
+    keyword: "when hand sanitizer doesn't work",
+    title: "When Hand Sanitizer Doesn't Work: Dirty or Greasy Hands",
+    description:
+      "When hand sanitizer doesn't work: visibly dirty or greasy hands. Sanitizer may not work well there — that's a soap-and-water moment.",
+    body: [
+      "When hand sanitizer doesn't work is worth knowing before you rely on it: visibly dirty or greasy hands are the classic case.",
+      "Sanitizer may not work well on hands that are visibly dirty or greasy, and it isn't effective against every germ or chemical. Soap and water is the better tool in those moments.",
+      "Keep sanitizer — at least 60% alcohol, covering every surface and rubbed until dry — for when there's no sink. When there is one, and especially when hands look dirty, wash.",
+    ],
+    question:
+      "When hand sanitizer doesn't work — dirty hands, do you find a sink or use it anyway?",
+  },
+  {
     slug: "how-long-to-rub-hand-sanitizer",
     date: "2026-12-10",
     keyword: "how long to rub hand sanitizer",
