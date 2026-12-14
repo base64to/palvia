@@ -14,6 +14,24 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "hand-sanitizer-myths",
+    date: "2026-12-27",
+    keyword: "hand sanitizer myths",
+    title: "Hand Sanitizer Myths",
+    description: "Myth: it replaces soap. Fact: soap and water is best with a sink; sanitizer 60%+ is the backup.",
+    body: ["Hand sanitizer myths start with the biggest one: that it replaces soap and water. It does not.", "Soap and water is the best way to clean hands in most situations, especially when hands are visibly dirty or greasy.", "Sanitizer with at least 60% alcohol is the backup when there is no sink — cover every surface and rub until dry."],
+    question: "Hand sanitizer myths \u2014 which one did you believe?",
+  },
+  {
+    slug: "clean-hands-after-shaking-hands",
+    date: "2026-12-26",
+    keyword: "clean hands after shaking hands",
+    title: "Clean Hands After Shaking Hands",
+    description: "A handshake shares whatever is on both hands — wash with soap, or use sanitizer 60%+ until dry.",
+    body: ["Clean hands after shaking hands matters because a handshake shares whatever is on both hands.", "Wash with soap and water when you can, especially before eating or touching your face.", "No sink? Use sanitizer with at least 60% alcohol, cover every surface, and rub until dry."],
+    question: "Clean hands after shaking hands \u2014 do you clean up after a handshake?",
+  },
+  {
     slug: "hand-sanitizer-travel-size-rules",
     date: "2026-12-26",
     keyword: "hand sanitizer travel size rules",
