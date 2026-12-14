@@ -14,6 +14,62 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "clean-hands-at-work",
+    date: "2026-12-17",
+    keyword: "clean hands at work",
+    title: "Clean Hands at Work: Desks, Handles, and Shared Surfaces",
+    description:
+      "Clean hands at work: shared desks and door handles add up. Wash with soap and water when you can, or use sanitizer with at least 60% alcohol and rub until dry.",
+    body: [
+      "Clean hands at work matters because shared desks, keyboards, and door handles are touched all day by many people.",
+      "Wash with soap and water when you can — it's the best way to clean your hands in most situations. At your desk with no sink handy, use sanitizer with at least 60% alcohol, cover every surface, and rub until dry.",
+      "Good moments: when you arrive, before eating, and after coughing or sneezing.",
+    ],
+    question: "Clean hands at work — do you keep sanitizer at your desk?",
+  },
+  {
+    slug: "when-to-use-hand-sanitizer",
+    date: "2026-12-16",
+    keyword: "when to use hand sanitizer",
+    title: "When to Use Hand Sanitizer: The No-Sink Moments",
+    description:
+      "When to use hand sanitizer: when there's no sink — before eating, after shared surfaces, after coughing. Use at least 60% alcohol and rub until dry.",
+    body: [
+      "When to use hand sanitizer is simple: when soap and water aren't available. Before eating, after touching shared surfaces, and after coughing or sneezing are classic moments.",
+      "Choose sanitizer with at least 60% alcohol, apply enough to cover every surface of both hands, and rub until dry — don't wipe or rinse it off early.",
+      "When a sink is available, soap and water is still the best way to clean your hands in most situations, especially if hands are visibly dirty or greasy.",
+    ],
+    question: "When to use hand sanitizer — when do you reach for it most?",
+  },
+  {
+    slug: "hand-sanitizer-dry-hands",
+    date: "2026-12-15",
+    keyword: "hand sanitizer dry hands",
+    title: "Hand Sanitizer Dry Hands: Moisturize After, Not Before",
+    description:
+      "Hand sanitizer dry hands: let sanitizer dry completely first, then moisturize. That keeps the sanitizer working and helps your skin.",
+    body: [
+      "Hand sanitizer dry hands are common, especially in winter. The order matters: sanitizer first, moisturizer second.",
+      "Apply sanitizer with at least 60% alcohol, cover every surface, and rub until completely dry. Only then apply moisturizer, so you don't dilute the sanitizer before it has done its job.",
+      "If your hands are visibly dirty or greasy, skip sanitizer and wash with soap and water instead.",
+    ],
+    question: "Hand sanitizer dry hands — do your hands get dry from sanitizer?",
+  },
+  {
+    slug: "how-much-hand-sanitizer-to-use",
+    date: "2026-12-14",
+    keyword: "how much hand sanitizer to use",
+    title: "How Much Hand Sanitizer to Use: Cover Every Surface",
+    description:
+      "How much hand sanitizer to use: enough to cover every surface of both hands. If it dries in a few seconds, use more and rub until dry.",
+    body: [
+      "How much hand sanitizer to use comes down to coverage: enough to cover every surface of both hands — palms, backs, between fingers, thumbs, and fingertips.",
+      "If your hands feel dry after just a few seconds, you probably didn't use enough. Add more and keep rubbing until dry; don't wipe or rinse it off early.",
+      "Use sanitizer with at least 60% alcohol when there's no sink, and wash with soap and water when you can.",
+    ],
+    question: "How much hand sanitizer to use — do you use enough, or just a tiny drop?",
+  },
+  {
     slug: "clean-hands-after-grocery-shopping",
     date: "2026-12-14",
     keyword: "clean hands after grocery shopping",
