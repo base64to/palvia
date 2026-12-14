@@ -14,6 +14,36 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "clean-hands-after-grocery-shopping",
+    date: "2026-12-14",
+    keyword: "clean hands after grocery shopping",
+    title: "Clean Hands After Grocery Shopping: The Cart Handle Habit",
+    description:
+      "Clean hands after grocery shopping: that cart handle is touched all day. Wash with soap and water, or use sanitizer with at least 60% alcohol and rub until dry.",
+    body: [
+      "Clean hands after grocery shopping is an easy moment to miss: the cart handle has been touched all day, and so have the bags and checkout surfaces.",
+      "Wash with soap and water when you can — it's the best way to clean your hands in most situations. With no sink handy, use sanitizer with at least 60% alcohol, cover every surface, and rub until dry.",
+      "Do it before you eat or drive, so whatever your hands picked up at the store doesn't end up on your food or steering wheel.",
+    ],
+    question:
+      "Clean hands after grocery shopping — right after the cart, or do you wait until you're home?",
+  },
+  {
+    slug: "clean-hands-after-the-gym",
+    date: "2026-12-13",
+    keyword: "clean hands after the gym",
+    title: "Clean Hands After the Gym: Before Your Bottle and Phone",
+    description:
+      "Clean hands after the gym: shared equipment means shared surfaces. Wash with soap and water, or use sanitizer with at least 60% alcohol and rub until dry.",
+    body: [
+      "Clean hands after the gym is a simple habit: shared equipment means shared surfaces, and your hands have touched a lot of them by the end of a workout.",
+      "Wash with soap and water when you can — it's the best way to clean your hands in most situations. With no sink handy, use sanitizer with at least 60% alcohol, cover every surface, and rub until dry.",
+      "Do it before you grab your water bottle, phone, or car keys, so whatever your hands picked up at the gym doesn't travel with you.",
+    ],
+    question:
+      "Clean hands after the gym — before your phone and water bottle, or after?",
+  },
+  {
     slug: "does-hand-sanitizer-kill-norovirus",
     date: "2026-12-13",
     keyword: "does hand sanitizer kill norovirus",
